@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-BiblioExpressApplication<biblioexpress>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.biblioexpress.BiblioExpressApplication",
+            "projectName": "biblioexpress",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
