@@ -26,3 +26,6 @@
 ### 2.3 Devolver Material y Calcular Multa (POST /api/prestamos/devolver)
 
 ### 2.4 Depurar DNIs Duplicados (POST /api/socios/depurar-duplicados)
+
+
+### 3. Pruba de inicializacion del Spring boot en visual studio code
